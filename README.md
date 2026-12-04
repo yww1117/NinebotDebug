@@ -176,4 +176,4 @@ GitHub Releases 分发。
 ## 许可证
 
 应用源代码使用 [MIT License](LICENSE)。AndroidX/Material 组件及 Ninebot
-相关名称、协议和固件仍归各自权利人所有。
+相关名称、协议和固件仍归各自权利人所有。 
